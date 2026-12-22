@@ -8,6 +8,9 @@ package:
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: bdf2a7b6cf3489e5c3fb77c76dd5627a9c595bc1e198a2bf28d4890481b3d8a6
+  patches:
+    # Fixed upstream after 2.4.0; drop with the next release.
+    - patches/0001-macos-arch-probe-uses-build-flags.patch
 
 build:
   number: 0
