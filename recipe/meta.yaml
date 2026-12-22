@@ -1,5 +1,5 @@
 {% set name = "scalene" %}
-{% set version = "2.3.0" %}
+{% set version = "2.4.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 57212ceeeeeef9891c344275592413f4b90fb407ecdec75b5b164f0eef2e6261
+  sha256: bdf2a7b6cf3489e5c3fb77c76dd5627a9c595bc1e198a2bf28d4890481b3d8a6
 
 build:
   number: 0
